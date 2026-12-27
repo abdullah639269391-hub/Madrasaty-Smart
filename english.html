@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اللغة الإنجليزية | مدرستي الذكية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>مدرستي الذكية</h2>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="index.html">المواد الدراسية</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>🌍 English World</h1>
+        <p>Learn English in a fun and easy way!</p>
+    </section>
+
+    <section class="subjects">
+        <h2>دروس اللغة الإنجليزية</h2>
+
+        <div class="subject-cards">
+            <div class="card">
+                <h3>🔤 Vocabulary</h3>
+                <p>تعلم كلمات إنجليزية جديدة ومعانيها.</p>
+            </div>
+
+            <div class="card">
+                <h3>📚 Grammar</h3>
+                <p>تعلم قواعد اللغة الإنجليزية بطريقة سهلة.</p>
+            </div>
+
+            <div class="card">
+                <h3>🗣️ Conversation</h3>
+                <p>تعلم تكوين الجمل وإجراء المحادثات.</p>
+            </div>
+        </div>
+    </section>
+<section class="quiz">
+    <h2>English Quiz 🇬🇧</h2>
+
+    <div class="quiz-box">
+        <h3>What is the meaning of "Apple"?</h3>
+
+        <button onclick="checkEnglishAnswer(false)">سيارة</button>
+        <button onclick="checkEnglishAnswer(true)">تفاحة</button>
+        <button onclick="checkEnglishAnswer(false)">كتاب</button>
+
+        <p id="englishResult"></p>
+    </div>
+</section>
+
+<script>
+function checkEnglishAnswer(correct) {
+    const result = document.getElementById("englishResult");
+
+    if (correct) {
+        result.textContent = "Correct Answer! Excellent 🎉";
+    } else {
+        result.textContent = "Try Again! 💪";
+    }
+}
+</script>
+</body>
+</html>

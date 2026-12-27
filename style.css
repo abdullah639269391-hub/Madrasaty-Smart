@@ -1,0 +1,480 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f5ff;
+    color: #10264d;
+}* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f5ff;
+    color: #10264d;
+}header {
+    background-color: #071B49;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #42C6FF;
+}.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background-color: #dcecff;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    color: #071B49;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 20px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.hero-text button {
+    background-color: #0878C9;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.hero-text button:hover {
+    background-color: #071B49;
+}.subjects {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: white;
+}
+
+.subjects h2 {
+    font-size: 35px;
+    color: #071B49;
+    margin-bottom: 12px;
+}
+
+.subjects p {
+    color: #64748b;
+    margin-bottom: 35px;
+    font-size: 18px;
+}
+
+.subject-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #f0f5ff;
+    padding: 30px 15px;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #071B49;
+    border: 1px solid #dcecff;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background-color: #0878C9;
+    color: white;
+    transform: translateY(-5px);
+}quiz {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: #eaf3ff;
+}
+
+.quiz h2 {
+    font-size: 35px;
+    color: #071B49;
+    margin-bottom: 12px;
+}
+
+.quiz > p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.quiz-box {
+    background-color: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.quiz-box h3 {
+    margin-bottom: 20px;
+    color: #071B49;
+}
+
+.quiz-box button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 13px;
+    border: 1px solid #0878C9;
+    border-radius: 8px;
+    background: white;
+    color: #071B49;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.quiz-box button:hover {
+    background-color: #0878C9;
+    color: white;
+}
+
+#result {
+    margin-top: 20px;
+    font-weight: bold;
+}.tips {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: white;
+}
+
+.tips h2 {
+    font-size: 35px;
+    color: #071B49;
+    margin-bottom: 30px;
+}
+
+.tip-card {
+    display: inline-block;
+    background-color: #eaf3ff;
+    color: #071B49;
+    padding: 25px;
+    margin: 10px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tip-card:hover {
+    background-color: #0878C9;
+    color: white;
+    transform: translateY(-5px);
+}footer {
+    background-color: #071B49;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    margin: 10px 0;
+    font-size: 16px;
+}@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 40px 6%;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .subject-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .tip-card {
+        display: block;
+    }
+}
+.card {
+    background: #dcecff;
+    padding: 25px;
+    border-radius: 12px;
+    display: block;
+    text-decoration: none;
+    color: #10264d;
+    margin: 10px;
+}
+subjects {
+    text-align: center;
+    padding: 50px 20px;
+    background: #f0f6ff;
+}
+
+.subjects h2 {
+    color: #10264d;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.subjects p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+#subjectSearch {
+    width: 80%;
+    max-width: 400px;
+    padding: 12px;
+    border: 2px solid #aac8f0;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.subject-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.subject-cards .card {
+    width: 180px;
+    padding: 25px 15px;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.subject-cards .card:hover {
+    transform: translateY(-7px);
+    background: #dcecff;
+}
+quiz {
+    text-align: center;
+    padding: 50px 20px;
+    background: #eaf2ff;
+}
+
+.quiz h2 {
+    color: #10264d;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.quiz p {
+    color: #555;
+}
+
+.quiz-box {
+    background: white;
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.quiz-box button {
+    background: #1d5db5;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.quiz-box button:hover {
+    background: #123d7a;
+    transform: scale(1.05);
+}
+#contact {
+    text-align: center;
+    padding: 50px 20px;
+    background: #10264d;
+    color: white;
+}
+
+#contact h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+#contact p {
+    font-size: 18px;
+    color: #dcecff;
+}
+tips {
+    color: #10264d;
+}
+
+.tips .tip {
+    color: #10264d;
+    background: #ffffff;
+}
+
+.tips h2 {
+    color: #10264d;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.subjects,
+.quiz,
+.tips,
+#contact {
+    animation: fadeUp 1s ease;
+}
+.card {
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.04);
+    box-shadow: 0 12px 25px rgba(16, 38, 77, 0.2);
+}
+
+button {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #10264d;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #7db8ff;
+}
+#topBtn {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    width: 50px;
+    height: 50px;
+    background: #1d5db5;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+#topBtn:hover {
+    background: #10264d;
+    transform: translateY(-5px);
+}
+.dark-mode {
+    background: #101827;
+    color: white;
+}
+
+.dark-mode .subjects,
+.dark-mode .quiz,
+.dark-mode .tips {
+    background: #1e293b;
+}
+
+.dark-mode .tip,
+.dark-mode .quiz-box,
+.dark-mode .subject-cards .card {
+    background: #334155;
+    color: white;
+}
+
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode p {
+    color: white;
+}

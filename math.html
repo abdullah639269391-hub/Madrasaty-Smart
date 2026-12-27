@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الرياضيات | مدرستي الذكية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>مدرستي الذكية</h2>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="index.html">المواد الدراسية</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>📐 عالم الرياضيات</h1>
+        <p>فكر، احسب، واكتشف متعة الرياضيات!</p>
+    </section>
+
+    <section class="subjects">
+        <h2>دروس الرياضيات</h2>
+
+        <div class="subject-cards">
+            <div class="card">
+                <h3>➕ العمليات الحسابية</h3>
+                <p>تعلم الجمع والطرح والضرب والقسمة.</p>
+            </div>
+
+            <div class="card">
+                <h3>📏 الهندسة</h3>
+                <p>تعرف على الأشكال الهندسية وخصائصها.</p>
+            </div>
+
+            <div class="card">
+                <h3>🔢 الكسور</h3>
+                <p>تعلم الكسور وكيفية التعامل معها.</p>
+            </div>
+        </div>
+    </section>
+<section class="quiz">
+    <h2>اختبر معلوماتك في الرياضيات!</h2>
+
+    <div class="quiz-box">
+        <h3>ما ناتج 8 × 7 ؟</h3>
+
+        <button onclick="checkMathAnswer(false)">54</button>
+        <button onclick="checkMathAnswer(true)">56</button>
+        <button onclick="checkMathAnswer(false)">64</button>
+
+        <p id="mathResult"></p>
+    </div>
+</section>
+
+<script>
+function checkMathAnswer(correct) {
+    const result = document.getElementById("mathResult");
+
+    if (correct) {
+        result.textContent = "إجابة صحيحة! أحسنت 🎉";
+    } else {
+        result.textContent = "حاول مرة أخرى 💪";
+    }
+}
+</script>
+</body>
+</html>

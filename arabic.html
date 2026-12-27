@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اللغة العربية | مدرستي الذكية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>مدرستي الذكية</h2>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="index.html">المواد الدراسية</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>📚 عالم اللغة العربية</h1>
+        <p>تعلّم لغتنا الجميلة بطريقة سهلة وممتعة!</p>
+    </section>
+
+    <section class="subjects">
+        <h2>دروس اللغة العربية</h2>
+
+       <div class="card">
+    <h3>📖 القراءة والفهم</h3>
+    <p>تعلم قراءة النصوص وفهم الأفكار الرئيسية واستخراج المعلومات.</p>
+</div>
+        <div class="card">
+    <h3>✍️ النحو والقواعد</h3>
+    <p>تعلم قواعد اللغة العربية، مثل الاسم والفعل والحرف والجملة الاسمية والفعلية.</p>
+</div>   
+        <div class="card">
+    <h3>📝 التعبير والكتابة</h3>
+    <p>تعلم كتابة موضوعات التعبير وتنظيم الأفكار وصياغة الجمل بطريقة صحيحة.</p>
+</div>   
+        </div>
+    </section>
+<section class="quiz">
+    <h2>اختبر معلوماتك في اللغة العربية!</h2>
+
+    <div class="quiz-box">
+        <h3>ما نوع كلمة "مدرسة"؟</h3>
+
+        <button onclick="checkArabicAnswer(false)">فعل</button>
+        <button onclick="checkArabicAnswer(true)">اسم</button>
+        <button onclick="checkArabicAnswer(false)">حرف</button>
+
+        <p id="arabicResult"></p>
+    </div>
+</section>
+
+<script>
+function checkArabicAnswer(correct) {
+    const result = document.getElementById("arabicResult");
+
+    if (correct) {
+        result.textContent = "إجابة صحيحة! أحسنت 🎉";
+    } else {
+        result.textContent = "حاول مرة أخرى 💪";
+    }
+}
+</script>
+</body>
+</html>

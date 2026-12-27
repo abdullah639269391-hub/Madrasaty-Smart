@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+
+    <h1>مدرستي الذكية</h1>
+    <p>تعلم اليوم.. اصنع مستقبلك غداً!</p>
+
+</body>
+</html>
+<title>مدرستي الذكية</title><link rel="stylesheet" href="style.css"><!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدرستي الذكية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>مدرستي الذكية</h2>
+<button id="themeBtn">🌙 الوضع الليلي</button>
+       <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="#subjects">المواد الدراسية</a>
+    <a href="#quiz">الاختبارات</a>
+    <a href="#contact">تواصل معنا</a>
+</nav>
+    </header>
+
+    <h2>الاختبارات</h2>
+    <p>اختبر معلوماتك وتأكد من فهمك للدروس.</p>
+</section><section id="contact">
+    <h2>تواصل معنا</h2>
+    <p>يسعدنا استقبال اقتراحاتكم وآرائكم لتطوير مدرستي الذكية.</p>
+
+</body>
+</html>
+<link rel="stylesheet" href="style.css"></header><section class="hero">
+
+    <div class="hero-text">
+        <h1>مستقبلك يبدأ من هنا!</h1>
+
+        <p>
+            اكتشف عالم التعلم الذكي،
+            وطور مهاراتك، واصنع مستقبلك بنفسك.
+        </p>
+
+        <button onclick="document.getElementById('subjects').scrollIntoView({behavior: 'smooth'})">
+    ابدأ التعلم الآن
+</button>
+    </div>
+
+</section>
+<section class="subjects" id="subjects">
+    <h2>المواد الدراسية</h2>
+
+    <p>اختار مادتك وابدأ رحلة التعلم</p>
+
+    <input
+        type="text"
+        id="subjectSearch"
+        placeholder="ابحث عن مادة دراسية..."
+    >
+
+    <div class="subject-cards">
+        <a href="arabic.html" class="card">📚 اللغة العربية</a>
+        <a href="english.html" class="card">🌍 اللغة الإنجليزية</a>
+        <a href="math.html" class="card">📐 الرياضيات</a>
+        <a href="science.html" class="card">🔬 العلوم</a>
+        <a href="social.html" class="card">🗺️ الدراسات الاجتماعية</a>
+    </div>
+</section>
+<section class="quiz" id="quiz">
+    <h2>اختبر معلوماتك!</h2>
+    <p>تحدى نفسك واكتشف مستواك الدراسي.</p>
+
+    <div class="quiz-box">
+        <section class="quiz" id="quiz">
+    <h2>اختبر معلوماتك!</h2>
+    <p>أجب عن الأسئلة واكتشف مستواك الدراسي.</p>
+
+    <div class="quiz-box">
+
+        <div class="question">
+            <h3>1- ما الكوكب المعروف بالكوكب الأحمر؟</h3>
+            <button onclick="answer(this, true, 0)">المريخ</button>
+            <button onclick="answer(this, false, 0)">الأرض</button>
+            <button onclick="answer(this, false, 0)">الزهرة</button>
+        </div>
+
+        <div class="question">
+            <h3>2- ما ناتج 5 × 6؟</h3>
+            <button onclick="answer(this, false, 1)">25</button>
+            <button onclick="answer(this, true, 1)">30</button>
+            <button onclick="answer(this, false, 1)">35</button>
+        </div>
+
+        <div class="question">
+            <h3>3- ما جمع كلمة كتاب؟</h3>
+            <button onclick="answer(this, false, 2)">كاتب</button>
+            <button onclick="answer(this, true, 2)">كتب</button>
+            <button onclick="answer(this, false, 2)">مكتبة</button>
+        </div>
+
+        <div class="question">
+            <h3>4- ما عاصمة مصر؟</h3>
+            <button onclick="answer(this, true, 3)">القاهرة</button>
+            <button onclick="answer(this, false, 3)">الإسكندرية</button>
+            <button onclick="answer(this, false, 3)">أسوان</button>
+        </div>
+
+        <div class="question">
+            <h3>5- ما الغاز الذي نتنفسه؟</h3>
+            <button onclick="answer(this, true, 4)">الأكسجين</button>
+            <button onclick="answer(this, false, 4)">الهيليوم</button>
+            <button onclick="answer(this, false, 4)">الهيدروجين</button>
+        </div>
+
+        <button id="finishQuiz" onclick="finishQuiz()">
+            عرض النتيجة
+        </button>
+
+        <p id="result"></p>
+
+    </div>
+</section>
+
+<script>
+let score = 0;
+let answered = [false, false, false, false, false];
+
+function answer(button, correct, questionNumber) {
+
+    if (answered[questionNumber]) {
+        return;
+    }
+
+    answered[questionNumber] = true;
+
+    if (correct) {
+        score++;
+        button.style.background = "#16a34a";
+    } else {
+        button.style.background = "#dc2626";
+    }
+
+    const question = button.parentElement;
+    const buttons = question.querySelectorAll("button");
+buttons.forEach(function (btn) {
+    btn.disabled = true;
+});
+}
+    buttons.forEach(function (btn) {
+        btn.disabled = true;
+    });
+
+function finishQuiz() {
+
+    if (answered.includes(false)) {
+        document.getElementById("result").textContent =
+            "أجب عن جميع الأسئلة أولاً!";
+        return;
+    }
+
+    let message = "";
+
+    if (score === 5) {
+        message = "ممتاز! أنت عبقري!";
+    } else if (score >= 3) {
+        message = "أحسنت! استمر في التعلم!";
+    } else {
+        message = "لا تستسلم! حاول مرة أخرى!";
+    }
+
+    document.getElementById("result").textContent =
+        "نتيجتك: " + score + " من 5 - " + message;
+
+    document.getElementById("finishQuiz").disabled = true;
+}
+</script>
+    const result = document.getElementById("result");
+
+    if (correct) {
+        result.textContent = "إجابة صحيحة! أحسنت 🎉";
+    } else {
+        result.textContent = "حاول مرة أخرى 💪";
+    }
+}
+</script>
+<section class="tips">
+    <h2>نصائح للنجاح والتفوق</h2>
+
+    <div class="tip">
+        📖 نظم وقتك وذاكر بانتظام
+    </div>
+
+    <div class="tip">
+        🎯 حدد أهدافك اليومية
+    </div>
+
+    <div class="tip">
+        💡 لا تتوقف عن التعلم
+    </div>
+</section>
+<footer>
+    <h3>مدرستي الذكية</h3>
+    <p>منصة تعليمية تساعدك على التعلم والإبداع.</p>
+    <p>جميع الحقوق محفوظة © 2026</p>
+</footer><input
+    type="text"
+    id="subjectSearch"
+    placeholder="ابحث عن مادة دراسية..."
+><script>
+const searchInput = document.getElementById("subjectSearch");
+const cards = document.querySelectorAll(".card");
+
+searchInput.addEventListener("input", function () {
+    const searchValue = this.value.trim();
+
+    cards.forEach(function (card) {
+        card.style.display = card.textContent.includes(searchValue)
+            ? "block"
+            : "none";
+    });
+});
+</script>
+<script>
+const themeBtn = document.getElementById("themeBtn");
+
+themeBtn.addEventListener("click", function () {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        themeBtn.textContent = "☀️ الوضع النهاري";
+    } else {
+        themeBtn.textContent = "🌙 الوضع الليلي";
+    }
+});
+</script>
+<button id="topBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    ↑
+    <script>
+const topBtn = document.getElementById("topBtn");
+
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 300) {
+        topBtn.style.display = "block";
+    } else {
+        topBtn.style.display = "none";
+    }
+});
+</script>
+</button>
+</body>

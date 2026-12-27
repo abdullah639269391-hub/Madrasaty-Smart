@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>العلوم | مدرستي الذكية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>مدرستي الذكية</h2>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="index.html">المواد الدراسية</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>🔬 عالم العلوم</h1>
+        <p>اكتشف أسرار الطبيعة والكون من حولك!</p>
+    </section>
+
+    <section class="subjects">
+        <h2>دروس العلوم</h2>
+
+        <div class="subject-cards">
+            <div class="card">
+                <h3>🧬 جسم الإنسان</h3>
+                <p>تعرف على أعضاء الجسم ووظائفها.</p>
+            </div>
+
+            <div class="card">🔬 العلوم</div>
+                <h3>🌱 الكائنات الحية</h3>
+                <p>تعرف على النباتات والحيوانات وخصائصها.</p>
+            </div>
+
+            <div class="card">
+                <h3>🌍 كوكب الأرض</h3>
+                <p>اكتشف الأرض والبيئة والظواهر الطبيعية.</p>
+            </div>
+        </div>
+    </section>
+<section class="quiz">
+    <h2>اختبر معلوماتك في العلوم! 🔬</h2>
+
+    <div class="quiz-box">
+        <h3>ما العضو المسؤول عن ضخ الدم في جسم الإنسان؟</h3>
+
+        <button onclick="checkScienceAnswer(false)">الرئة</button>
+        <button onclick="checkScienceAnswer(true)">القلب</button>
+        <button onclick="checkScienceAnswer(false)">المعدة</button>
+
+        <p id="scienceResult"></p>
+    </div>
+</section>
+
+<script>
+function checkScienceAnswer(correct) {
+    const result = document.getElementById("scienceResult");
+
+    if (correct) {
+        result.textContent = "إجابة صحيحة! أحسنت 🎉";
+    } else {
+        result.textContent = "حاول مرة أخرى 💪";
+    }
+}
+</script>
+</body>
+</html>
